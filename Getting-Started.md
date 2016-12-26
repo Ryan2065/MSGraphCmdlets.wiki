@@ -20,3 +20,7 @@ To use the Graph cmdlets, you first need to create an application in your Azure 
 10. Select Grant Permissions now to allow people in your organization to use this application:
 ![](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/GrantPermissions.jpg)
 
+To now use this application with the Graph cmdlets, simply run this command:
+
+`Get-GraphAuthenticationToken -TenantName 'MyTenantName.OnMicrosoft.Com' -Credential (Get-Credential) -clientID "ID From Step 6" -redirecturi "URL from step 4"`
+
