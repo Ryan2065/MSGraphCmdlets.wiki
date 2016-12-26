@@ -7,3 +7,4 @@ To use the Graph cmdlets, you first need to create an application in your Azure 
 2. Name the application
 3. Application Type will be "Native"
 4. Redirect URI simply needs to be an active URL. I use the link to this git repo: https://github.com/Ryan2065/MSGraphCmdlets
+![Create Application](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/CreateApp.png)
