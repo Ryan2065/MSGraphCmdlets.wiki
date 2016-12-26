@@ -11,4 +11,12 @@ To use the Graph cmdlets, you first need to create an application in your Azure 
 5. Click Create
 6. Click on your new application. Save your Application Id since this is also needed for the cmdlets
 ![](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/ClickApp.jpg)
-7. 
+7. Click on Required Permissions, then Add
+![](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/AddPermissions.jpg)
+8. Select the Microsoft Graph API
+![](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/GraphAPI.jpg)
+9. Select the permissions you need for the app. I generally select all permissions. These are delegated permissions, so they can only be used if the user also has them. For instance, if a user only has permissions to query groups but not create, they will not be able to create groups with this app even if you select the create group permission. 
+![](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/SelectPermissions.jpg)
+10. Select Grant Permissions now to allow people in your organization to use this application:
+![](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/GrantPermissions.jpg)
+
