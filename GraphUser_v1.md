@@ -94,3 +94,21 @@ GraphUser_v1 has the following properties and methods:
 [Get_RegisteredDevices](https://graph.microsoft.io/en-us/docs/api-reference/v1.0/api/user_list_registereddevices)
 
 [Get_Manager](https://graph.microsoft.io/en-us/docs/api-reference/v1.0/api/user_list_manager)
+
+[Get_DirectReports](https://graph.microsoft.io/en-us/docs/api-reference/v1.0/api/user_list_directreports)
+
+[Get_MemberOf](https://graph.microsoft.io/en-us/docs/api-reference/v1.0/api/user_list_memberof)
+
+[Get_CreatedObjects](https://graph.microsoft.io/en-us/docs/api-reference/v1.0/api/user_list_createdobjects)
+
+[Get_OwnedObjects](https://graph.microsoft.io/en-us/docs/api-reference/v1.0/api/user_list_ownedobjects)
+
+[Get_Messages](https://graph.microsoft.io/en-us/docs/api-reference/v1.0/api/user_list_messages)
+
+[Get_mailFolders](https://graph.microsoft.io/en-us/docs/api-reference/v1.0/api/user_list_mailfolders)
+
+[Get_calendar](https://graph.microsoft.io/en-us/docs/api-reference/v1.0/api/user_list_calendars)
+
+[Get_calendars](https://graph.microsoft.io/en-us/docs/api-reference/v1.0/api/user_list_calendars)
+
+[Assign_Manager](https://graph.microsoft.io/en-us/docs/api-reference/v1.0/api/user_post_manager)
