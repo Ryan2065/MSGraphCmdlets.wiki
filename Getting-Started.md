@@ -1,26 +1,11 @@
-To use the Graph cmdlets, you first need to create an application in your Azure AD environment. You can do this manually (5-10 minutes) or ~~through the Graph cmdlets~~ (will be added later).
+To use the cmdlets, you first need to authenticate with the command:
 
-# Manual Steps
+`Get-GraphAuthenticationToken -TenantName 'MyTenant.OnMicrosoft.com' -Credential (Get-Credential)`
 
-1. Go to [App Registrations](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps) in https://portal.azure.com.
-![App Registrations](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/AppRegistrations.jpg)
-2. Name the application
-3. Application Type will be "Native"
-4. Redirect URI simply needs to be an active URL. Save the link because it will be needed later. I use the link to this git repo: https://github.com/Ryan2065/MSGraphCmdlets
-![Create Application](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/CreateApp.png)
-5. Click Create
-6. Click on your new application. Save your Application Id since this is also needed for the cmdlets
-![](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/ClickApp.jpg)
-7. Click on Required Permissions, then Add
-![](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/AddPermissions.jpg)
-8. Select the Microsoft Graph API
-![](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/GraphAPI.jpg)
-9. Select the permissions you need for the app. I generally select all permissions. These are delegated permissions, so they can only be used if the user also has them. For instance, if a user only has permissions to query groups but not create, they will not be able to create groups with this app even if you select the create group permission. 
-![](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/SelectPermissions.jpg)
-10. Select Grant Permissions now to allow people in your organization to use this application:
-![](https://github.com/Ryan2065/WikiImages/blob/master/Getting%20Started/GrantPermissions.jpg)
+This will set a global variable to store the authentication token. After that variable is set, you can start using the cmdlets!  Try to get all users with Get-GraphUsers.
 
-To now use this application with the Graph cmdlets, simply run this command:
+If you want to run a query that currently has no function created for it yet, you can use Invoke-GraphMethod. For instance, if you want to get a user's drive, you can use this query:
 
-`Get-GraphAuthenticationToken -TenantName 'MyTenantName.OnMicrosoft.Com' -Credential (Get-Credential) -clientID "ID From Step 6" -redirecturi "URL from step 4"`
+`Invoke-GraphMethod -Query "users/USERID/drive"`
 
+The functions will return a custom class assuming one is built for the object. For instance, Get-GraphUser will return objects of type GraphUser_v1. On any user object you can run a number of methods which will get you group membership, owned devices, calendars, etc. You can also assign managers with the Assign_Manager method.
