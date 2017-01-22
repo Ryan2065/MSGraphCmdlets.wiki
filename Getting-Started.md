@@ -8,4 +8,4 @@ If you want to run a query that currently has no function created for it yet, yo
 
 `Invoke-GraphMethod -Query "users/USERID/drive"`
 
-The functions will return a custom class assuming one is built for the object. For instance, Get-GraphUser will return objects of type GraphUser_v1. On any user object you can run a number of methods which will get you group membership, owned devices, calendars, etc. You can also assign managers with the Assign_Manager method.
+The functions will return the JSON response object.
